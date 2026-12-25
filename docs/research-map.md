@@ -1,8 +1,11 @@
 # Research Map
 
+> **Status (2026-12-25): unvalidated design hypothesis — not a deployment basis.**
+> This page is an unsourced orientation list, not a literature review: the directions below are named without citations, and overlap with them is not evidence of effectiveness. The element-by-element overlap table (what is already covered by existing controls, where placement differs, and what remains a contribution candidate) is in [`parallax-rlac-v2.en.md`](parallax-rlac-v2.en.md) (English) / [`parallax-rlac-v2.ko.md`](parallax-rlac-v2.ko.md) (Korean). Where this page and the v2 document differ, the v2 document's downgraded claim grades take precedence.
+
 PARALLAX/RLAC overlaps with several known AI safety and alignment directions.
 
-## Related directions
+## Related directions (named without sources)
 
 - Constitutional AI
 - deliberative alignment
@@ -26,7 +29,7 @@ Compared with model-level alignment, it is:
 - model-agnostic
 - fast to modify
 - weaker than training or technical controls
-- useful for personal, local, and small-team deployments
+- aimed at personal, local, and small-team settings where an enterprise safety stack is unavailable (usefulness unmeasured)
 
 ## Main distinction
 

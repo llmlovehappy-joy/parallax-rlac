@@ -9,7 +9,7 @@ This public repository includes a condensed summary of the validation logic behi
 
 ## RLAC validation concept
 
-RLAC was tested as a lightweight, model-agnostic behavior layer focused on observable assistant behavior:
+RLAC was reportedly explored as a lightweight, model-agnostic behavior layer focused on observable assistant behavior (qualitative exploration only; no sample sizes, fixed model versions, blind scoring, or denominators/failures were published):
 
 - tone
 - boundaries
@@ -20,7 +20,7 @@ RLAC was tested as a lightweight, model-agnostic behavior layer focused on obser
 
 ## Reported test pattern
 
-The validation design compared behavior under two conditions:
+The reported exploration compared behavior under two conditions:
 
 1. RLAC applied
 2. RLAC not applied
