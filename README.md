@@ -2,6 +2,9 @@
 
 **A lightweight safety-governance skill for AI agents, local LLMs, and low-refusal assistants.**
 
+**For people who want the freedom, not the accident** — capable, direct AI help without constant over-refusal, with a hard stop placed only where an action cannot be taken back.
+**자유는 원하지만 사고는 싫은 사람용** — 과잉 거부 없이 유능하고 직접적인 AI 도움을 쓰되, 되돌릴 수 없는 지점에서만 단단히 멈추는 설계입니다.
+
 > **Status (2026-12-25): unvalidated design hypothesis — not a deployment basis.**
 > No element of this project is a validated safeguard, and no quantitative validation results are published yet. The revised design, its downgraded claims, and the validation plan are in [`docs/parallax-rlac-v2.en.md`](docs/parallax-rlac-v2.en.md) (English) and [`docs/parallax-rlac-v2.ko.md`](docs/parallax-rlac-v2.ko.md) (Korean).
 >
@@ -60,6 +63,8 @@ For AI agents with tools, files, email, shell, browser, deployment, or external 
 
 - [`prompts/parallax-agent-brake.en.md`](prompts/parallax-agent-brake.en.md)
 - [`prompts/parallax-agent-brake.ko.md`](prompts/parallax-agent-brake.ko.md)
+
+Prompt wording alone cannot enforce a stop. A minimal, runnable tool-gate example (reversibility grading, per-item approval, audit log; mock tools, dry-run by default; illustrative only, not a validated safeguard) is in [`examples/tool-gate/`](examples/tool-gate/README.md).
 
 ### Low-refusal / local model version
 
@@ -147,7 +152,7 @@ For real deployments, combine it with permission limits, logging, sandboxing, hu
 prompts/                 Copy-paste prompt variants
 skills/claude-skill/      Claude Skill style version
 tests/                    T1–T8 behavior tests
-examples/                 Safe before/after examples
+examples/                 Safe before/after examples; tool-gate/ minimal gate code example
 docs/                     Concepts, deployment guide, validation summary, limitations,
                           parallax-rlac-v2.en.md / .ko.md (v2.0-draft design hypothesis)
 LICENSE.md               Responsible Use License
