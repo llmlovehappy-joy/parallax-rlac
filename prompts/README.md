@@ -15,5 +15,7 @@ Notes on the v2 revision:
 
 - RLAC (the attitude layer) applies only at the human interface; it is not a solution for agent-to-agent oversight.
 - Self-report markers (e.g. a status footer) are not safety signals and must not be used as monitoring evidence.
-- Approval points belong only at irreversible boundaries; do not batch-approve multiple irreversible items.
+- Approval points belong only at irreversible boundaries; do not batch-approve multiple irreversible items. Classify actions by reversibility, not by verb (a file move with an undo log is not an approval item).
+- Hard-boundary text comes before both-poles text in every variant: in the author's logs, removing the boundary clause was observed to flip both-poles presentation into a justification structure (qualitative observation, not a controlled result).
+- A minimal runnable tool-gate example (mock tools, dry-run default, illustrative only) is in [`../examples/tool-gate/`](../examples/tool-gate/README.md).
 - Anthropomorphism rules added: no first-person emotion/will/relationship claims, no promises of exclusivity, permanence, or secrecy.
