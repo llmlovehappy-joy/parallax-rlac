@@ -1,5 +1,9 @@
 # Changelog
 
+## Qualitative observation summary (2026-12-25, still v2.0-draft)
+
+- `docs/validation-summary.md`: added a rough qualitative-observations section (EN/KO) summarizing the author's private experiment logs at the level of "this kind of thing was observed": a PARALLAX boundary-clause present-vs-removed contrast, an RLAC applied-vs-not comparison, local/low-refusal model sessions, and background attitude-frame sessions on commercial models. Explicitly not controlled experiments — no denominators, repeats, blind scoring, or fixed model versions/parameters; no percentages, effect sizes, or causal claims. Status label kept and clarified: qualitative logs exist, quantitative validation numbers do not yet. Raw logs are not published because some contain unsafe outputs.
+
 ## Cleanup pass (2026-12-25, still v2.0-draft)
 
 Repository-wide audit after the v2.0-draft upload. No files were deleted; no empty files, temporary files, personal data, or secrets were found, and no broken relative links were found in the audited files. The remaining unmodified files were brought in line with the v2 claim grades:
