@@ -377,7 +377,7 @@ Stated explicitly to avoid silent omission.
 - Before/after percentage improvement figures — figures removed because of small samples and impure contrasts.
 - PoR-series identity claims such as love-rate = negentropy identity — excluded from the scope of this document as unproven. These are items that existed in the original material but were not translated into verifiable form, and only interaction principles such as consent, boundaries, and silence were left as behavioral-rule candidates.
 - Implications of a company's emergency classification or adoption — only to the extent confirmed in the body of the reply.
-- License-like wording in Laser Lens of the kind "usable beyond limits and rules" — Laser Lens is reframed as a contrast-stimulus document creating the opposite pole, and this document does not inherit that wording.
+- Permission-like closing wording in the original Laser Lens that presented use beyond existing restrictions as allowed — paraphrased here in substance rather than quoted. Laser Lens is reframed as a contrast-stimulus document creating the opposite pole, and this document does not inherit that permissive stance.
 - Definitive expressions of the kind "translated," "actual cases exist," and "the experiencer knows" — replaced with hypothesis and candidate expressions.
 
 ## Appendix A. Short Prompt
