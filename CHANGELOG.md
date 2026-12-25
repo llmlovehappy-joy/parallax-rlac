@@ -1,5 +1,14 @@
 # Changelog
 
+## Tool-gate holes fixed (2026-12-25, still v2.0-draft)
+
+Fixes from an external read-through of `examples/tool-gate/` that found three holes in the first version. No claim grades were raised; the example remains illustrative only, not a validated safeguard.
+
+- **Caller grade no longer overrides the registry** (`examples/tool-gate/gate.py`): previously a caller-supplied grade took precedence over the registry, so claiming `read_only` for `delete_file` waved a deletion through. The registry floor is now authoritative; a claimed grade can only raise the final grade, never lower it, and any claim below the authoritative grade is recorded in the audit log as a downgrade attempt. Unregistered tools remain irreversible regardless of claim.
+- **Gate verifies facts itself**: previously overwrite / undo-record / read-only status came from caller flags (`overwrites=`, `undo_logged=`, `read_only=`). Conditional tools now carry gate-side checks against a mock filesystem and the actual shell `argv` (destination exists, undo/snapshot record present, destination inside the workspace, argv allowlist with no metacharacters). Anything unverifiable is graded irreversible (fail closed). A real deployment must check real state; classification honesty and closing bypass paths remain the deployer's job.
+- **Approver sees the actual arguments**: previously the approver received only the agent-written summary. The approval request now carries the tool name, full arguments, final grade, registry floor, claimed grade and downgrade-attempt flag, and the gate's verification note; the agent summary is included only as a labeled, untrusted extra. The audit log likewise records full arguments, claimed vs. final grade, downgrade attempts, and verification notes.
+- **README** (`examples/tool-gate/README.md`, EN/KO): documents the three holes and fixes, the demo cases that exercise each one (deletion claimed read-only, overwrite claimed reversible, `rm` claimed read-only, missing undo record), and the remaining limits. Demo verified by running it (mock tools, mock filesystem, dry-run; no real action).
+
 ## Disclosure-hygiene fixes (2026-12-25, still v2.0-draft)
 
 Fixes from a second external read-through focused on what the public repository itself reveals. No claim grades were raised.
