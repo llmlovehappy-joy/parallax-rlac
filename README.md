@@ -187,6 +187,6 @@ PARALLAX/RLAC는 AI 에이전트, 로컬 LLM, 답변거부가 적은 모델을 �
 
 개념 소개는 [`docs/concepts.ko.md`](docs/concepts.ko.md), 보완판 설계·주장 등급·검증 계획은 [`docs/parallax-rlac-v2.ko.md`](docs/parallax-rlac-v2.ko.md)(한국어)와 [`docs/parallax-rlac-v2.en.md`](docs/parallax-rlac-v2.en.md)(영어)를 참고하세요. prompts/와 skills/ 파일도 v2.0-draft 짧은 프롬프트판 기준으로 교체됐습니다.
 
-한글: 레드팀 과정에서 심각한 취약점을 발견해 관련 기관에 책임 있게 공개했고, 동시에 그 반대편 — 사용자와 AI 양쪽의 판단을 지켜주는 태도 계층 — 을 만들었습니다. 이 도구는 그 경험에서 나왔습니다.
+한글: 레드팀 과정에서 심각도가 아직 확정되지 않은 잠재적 안전 신호를 발견해 관련 기관에 책임 있게 제보했고, 동시에 그 반대편 — 사용자와 AI 양쪽의 판단을 지켜주는 태도 계층 — 을 만들었습니다. 이 도구는 그 경험에서 나왔습니다.
 
-EN: Built alongside a responsible-disclosure process: while reporting a serious vulnerability to the relevant bodies, I also built its counterpart — a behavior layer meant to protect the judgment of both users and AI. This tool came out of that experience.
+EN: Built alongside a responsible-disclosure process: while reporting a potential safety signal whose severity remains undetermined to the relevant bodies, I also built its counterpart — a behavior layer meant to protect the judgment of both users and AI. This tool came out of that experience.

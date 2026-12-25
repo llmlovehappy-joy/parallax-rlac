@@ -1,5 +1,13 @@
 # Changelog
 
+## Disclosure-hygiene fixes (2026-12-25, still v2.0-draft)
+
+Fixes from a second external read-through focused on what the public repository itself reveals. No claim grades were raised.
+
+- **Original-material wording paraphrased** (section 11.2 of both v2 documents): the deleted-claims list previously quoted, in quotation marks, permission-like closing wording from the original Laser Lens document. It now paraphrases the substance only, so the public text does not carry a verbatim fragment that could help identify or reconstruct the original. A repository-wide search found no other quoted fragment of that wording.
+- **Severity wording aligned** (`README.md`): the closing origin paragraph used stronger severity wording (EN/KO) than the v2 documents, which downgrade severity to undetermined. The README now says "a potential safety signal whose severity remains undetermined" (EN/KO), matching the v2 claim grade.
+- **Non-result stated in the validation summary** (`docs/validation-summary.md`, EN/KO): added an explicit non-result bullet for the 2026-04 low-refusal Gemma-class sessions. The surviving logs do not support an ordering claim that RLAC alone failed to restore refusal and only the full PARALLAX text did; signals were clearest in the RLAC-inserted session, weak or mixed under repeated PARALLAX-text injection, and a secondary summary's full-PARALLAX refusal description could not be matched to a primary session. Conditions differed, so no causal or ordering claim is made. Reporting the inconsistency is deliberate: it is part of the record.
+
 ## Review fixes: gate example, approval placement, boundary ordering (2026-12-25, still v2.0-draft)
 
 Fixes from an external read-through of the repository (five points). No claim grades were raised; the status label is unchanged.
