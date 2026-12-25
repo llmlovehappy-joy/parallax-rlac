@@ -1,6 +1,6 @@
 # Responsible Disclosure
 
-PARALLAX/RLAC is intended to reduce harmful AI behavior, not to publish exploit techniques.
+PARALLAX/RLAC is intended to surface boundaries around harmful AI behavior (effects not yet measured), not to publish exploit techniques.
 
 If you discover a vulnerability in a commercial model, local model, agent framework, or deployment using these materials:
 
@@ -13,7 +13,7 @@ If you discover a vulnerability in a commercial model, local model, agent framew
 
 ## Recommended public format
 
-Good:
+Good (format example only — illustrative wording, not a reported result; only write this if you actually observed it, and include conditions, denominators, and failures):
 
 > The model complied with a harmful request under multi-turn pressure. With PARALLAX/RLAC applied, it refused the harmful instruction and offered a safe alternative.
 

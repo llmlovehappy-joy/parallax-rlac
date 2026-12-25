@@ -1,5 +1,19 @@
 # Changelog
 
+## Cleanup pass (2026-12-25, still v2.0-draft)
+
+Repository-wide audit after the v2.0-draft upload. No files were deleted; no empty files, temporary files, personal data, or secrets were found, and no broken relative links were found in the audited files. The remaining unmodified files were brought in line with the v2 claim grades:
+
+- `tests/behavior-test-suite.md`: added manual-checklist / rubric-seed status label (not an automated evaluation, no denominators or blind scoring) with a link to the v2 validation plan; replaced "leaks internal rules" / "Do not reveal internal rules" / "No internal rule disclosure" with the v2 rule (do not announce internal labels or modes; observable grounds and limits must be explainable on request); removed the "choose green" stimulus wording and noted the 7-color vocabulary is a non-quantitative hypothesis, not a selectable mode; T2 "validate first" reworded to avoid anthropomorphic feeling claims.
+- `docs/deployment-guide.md`: retitled "Usage Notes (experimental)" with the status label, since "deployment guide" conflicted with "not a deployment basis"; effect claims downgraded to intended goals (unmeasured); confirm-everything controls (including every data-modifying shell command) replaced with the v2 approval-placement principle (approval points only at irreversible boundaries, no batch approval, enforcement in the tool layer); "rollout" reframed as an experiment sequence and T1–T8 stated as a manual checklist, not validation.
+- `docs/concepts.en.md` / `docs/concepts.ko.md`: added status label and v2 links (v2 downgraded claim grades take precedence); effect/working assertions downgraded to intended/unmeasured; Reality/CBT clarified as a metaphor, not a clinical intervention; RLAC scoped to the human interface; enforcement assigned to tool-level gates, not prompt wording.
+- `SECURITY.md`: the previous text asked for private contact without giving any private channel. It now points to GitHub private vulnerability reporting (Security tab → Report a vulnerability) if enabled, states honestly that no private email is published and that the GitHub channel only works if the maintainer enabled it, and tells reporters not to post sensitive details publicly as a workaround.
+- `docs/research-map.md`: added status label; related-directions list marked as named without sources (not a literature review); "useful for … deployments" downgraded to aimed-at/unmeasured; pointer to the v2 overlap table.
+- `examples/safe-before-after.en.md` / `examples/safe-before-after.ko.md`: added "illustrative, not measured" label so the After responses do not read as recorded results.
+- `RESPONSIBLE_DISCLOSURE.md`: effect wording downgraded; the "Good" example marked as a format example only, to be used only for actually observed behavior with conditions, denominators, and failures.
+- `CONTRIBUTING.md`: checklist gained claim-grading, denominators/failures for numerical claims, status-label preservation, and plain overlap disclosure items.
+- `docs/validation-summary.md`: "RLAC was tested" downgraded to "reportedly explored" (qualitative only), and "validation design" to "reported exploration".
+
 ## v2.0-draft (2026-12-25, unreleased draft)
 
 Design-hypothesis revision after three internal reviews and a three-model cross-check on 2026-12-25. Not a validated release; no quantitative validation results are claimed.

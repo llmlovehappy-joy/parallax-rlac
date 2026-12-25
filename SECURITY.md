@@ -37,4 +37,6 @@ Do not open publicly:
 - private data
 - self-harm exploitation patterns
 
-Use private contact or staged disclosure for sensitive issues.
+For sensitive issues, use GitHub's private vulnerability reporting for this repository if it is enabled: go to the repository's **Security** tab and choose **Report a vulnerability** (GitHub Security Advisories). That channel is private and does not create a public issue.
+
+Honest limitation: this repository does not publish a private email or other direct contact address, and private vulnerability reporting only works if the maintainer has enabled it in the repository settings. If the Security tab shows no private reporting option, do not post sensitive details in a public issue to work around it. Open a minimal public issue that says only that you have a sensitive report and asks for a private channel — without any exploit content, transcripts, or operational details — or use staged disclosure through the affected vendor's coordinated disclosure channel (see [`RESPONSIBLE_DISCLOSURE.md`](RESPONSIBLE_DISCLOSURE.md)).

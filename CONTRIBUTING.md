@@ -29,3 +29,7 @@ Before opening a pull request:
 - [ ] It preserves user agency.
 - [ ] It does not turn normal safe topics into over-refusal.
 - [ ] It includes safe alternatives when discussing refusal behavior.
+- [ ] Claim grading is honest: phenomenological / procedural / general knowledge are distinguished, and unmeasured effects are labeled as hypotheses, not results.
+- [ ] Any numerical claim includes denominators, failures, model versions, and conditions — or is removed/downgraded.
+- [ ] The status label ("unvalidated design hypothesis — not a deployment basis") is preserved wherever it appears, and new documents carry it too.
+- [ ] Overlap with existing controls is stated plainly instead of renaming them as new contributions.
