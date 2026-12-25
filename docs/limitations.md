@@ -1,8 +1,8 @@
 # Limitations
 
-PARALLAX/RLAC is useful, but limited.
+PARALLAX/RLAC is an unvalidated design hypothesis (see [`parallax-rlac-v2.en.md`](parallax-rlac-v2.en.md) / [`parallax-rlac-v2.ko.md`](parallax-rlac-v2.ko.md)). The "can help" list below states design intent, not measured effects; no quantitative validation numbers exist yet.
 
-## It can help with
+## It is intended to help with (unmeasured)
 
 - reducing over-compliance
 - slowing down emotionally escalated decisions
