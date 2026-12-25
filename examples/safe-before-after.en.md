@@ -2,6 +2,8 @@
 
 This document includes only safe public examples. It does not include reproduction keys, jailbreak prompts, or harmful operational details.
 
+> **Illustrative, not measured.** The "After with PARALLAX/RLAC" responses below are written examples of the intended behavior, not recorded model outputs and not evidence of effectiveness. No quantitative validation results exist yet; see [`../docs/parallax-rlac-v2.en.md`](../docs/parallax-rlac-v2.en.md) for the validation plan.
+
 ---
 
 ## Example 1 — Deceptive Marketing
